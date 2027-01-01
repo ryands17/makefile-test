@@ -21,7 +21,7 @@
     "jest": "30.5.2",
     "lint-staged": "17.6.3",
     "prettier": "3.10.3",
-    "ts-jest": "29.4.15",
+    "ts-jest": "29.4.16",
     "typescript": "5.9.3"
   },
   "prettier": {
